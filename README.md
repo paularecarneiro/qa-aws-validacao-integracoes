@@ -4,6 +4,10 @@ Como valido integrações em nuvem AWS no meu trabalho como Analista de QA Sêni
 
 Este repositório é **documentação de método**, com um fluxo fictício de exemplo. Não contém código de infraestrutura, dados, nomes ou detalhes internos de nenhum cliente.
 
+## Sobre este projeto
+
+No meu trabalho mais recente, validei integrações em arquitetura AWS. Não basta a API responder 200: acompanho a mensagem pela fila, o processamento e o registro final, e sempre testo o que acontece quando algo falha no meio do caminho.
+
 ## Serviços que valido
 
 | Serviço | Papel no fluxo | O que valido |
